@@ -103,4 +103,9 @@ $ crontab -e
 $ crontab ~/aws/access/import-cron-jobs-combined.sh
 ```
 
+Перезапускаем инстанцию
+```
+$ sudo reboot
+```
+
 **На этом установка завершена**
